@@ -589,7 +589,7 @@ _G.PGHACKSConfig = _G.PGHACKSConfig or {
     ColorBodyV2 = false,
     ColorBodyV3 = false,
     WallXuyenTuong = false,
-    ColorBodyNew = false,       WallVehicle = false,
+    ColorBodyNew = true,       WallVehicle = false,
     EspItem_Master = false,
     EspItem_AR = true,
     EspItem_Sniper = true,
